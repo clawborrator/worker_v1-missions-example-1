@@ -1,0 +1,7 @@
+.env
+.env.local
+*.key
+secrets/
+.mission/
+.DS_Store
+node_modules/
